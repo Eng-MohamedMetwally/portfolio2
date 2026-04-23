@@ -1,0 +1,265 @@
+/* تنسيقات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+/* الشريط العلوي */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+/* تنسيق النصوص */
+.tech-word {
+    font-size: 1.5rem;
+    font-weight: 800; /* عريض جداً */
+    color: #1e3a8a;
+    letter-spacing: -0.5px; /* تقريب الحروف بيدي شكل مودرن */
+    line-height: 1;
+}
+
+.learning-word {
+    font-size: 0.95rem;
+    color: #4b5563;
+    font-weight: 400;
+}
+
+.roadmap-line {
+    font-size: 0.7rem;
+    color: #3b71ca;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px; /* تباعد الحروف بيدي فخامة */
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+}
+
+/* إضافة خط صغير جنب كلمة Roadmap */
+.roadmap-line::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e5e7eb;
+    margin-left: 8px;
+}
+
+/* أزرار تسجيل الدخول */
+.btn-login {
+    background: #0056b3;
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-signup {
+    background: #00cba9;
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* الجزء الرئيسي */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #e6f2ff 100%);
+}
+
+.btn-get-started {
+    background: #0056b3;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* الكروت */
+.roadmaps-container { padding: 50px; text-align: center; }
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+.btn-view {
+    width: 100%;
+    background: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.btn-get-started {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3b71ca; /* اللون الأزرق اللي في صورتك */
+    color: white;
+    text-decoration: none; /* عشان يشيل الخط اللي تحت الكلام */
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-get-started:hover {
+    background-color: #2c5496; /* يغمق شوية لما تقف عليه */
+}
+/* 1. السطرين دول هيجيبوا الكلام والزرار في النص بالظبط */
+.hero-content, .main-section { 
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 100px 20px !important; /* بيدي مساحة فوق وتحت */
+}
+
+/* 2. السطر ده عشان يشيل الخط اللي تحت الزرار ويرجع شكله القديم */
+.btn-get-started, .hero-content a {
+    text-decoration: none !important; /* شيل الخط */
+    display: inline-block !important;
+    margin-top: 20px !important;
+}
+
+/* 3. ده عشان الـ Roadmaps تكون مخفية في الأول */
+#roadmaps-section {
+    display: none; 
+}
+/* تنسيق زرار Get Started */
+.hero-content a {
+    display: inline-block;
+    background-color: #3b71ca !important; /* اللون الأزرق اللي كان في الصورة الأولى */
+    color: white !important;             /* لون الخط أبيض */
+    padding: 12px 25px !important;       /* مساحة جوه الزرار عشان ميبقاش ضيق */
+    text-decoration: none !important;    /* أهم سطر عشان يشيل الخط اللي تحت الكلام */
+    border-radius: 6px !important;       /* عشان الزوايا تبقى دائرية بسيطة */
+    font-weight: bold !important;        /* يخلي الخط عريض شوية */
+    margin-top: 20px !important;         /* يبعده شوية عن النص اللي فوقه */
+    transition: background-color 0.3s ease; /* حركة ناعمة لما تلمسه بالماوس */
+}
+
+/* تأثير عند الوقوف بالماوس (Hover) */
+.hero-content a:hover {
+    background-color: #2c5496 !important; /* يغمق شوية لما تقف عليه */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* ظل خفيف عشان يبان إنه زرار حقيقي */
+}
+/* تنسيق قائمة التنقل */
+.navbar-nav {
+    list-style: none;     /* بيشيل النقط السوداء */
+    margin: 0;
+    padding: 0;
+    display: flex;        /* بيخلي العناصر تيجي جنب بعضها عرضياً */
+    gap: 20px;            /* بيدي مسافة بين كل كلمة والتانية */
+}
+
+.navbar-nav li {
+    display: inline-block;
+}
+
+/* تنسيق الروابط (الكلام نفسه) */
+.navbar-nav li a {
+    text-decoration: none; /* بيشيل الخط اللي تحت الكلام */
+    color: #333;           /* لون الخط (تقدر تغيره للأزرق لو حابب) */
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+/* حركة لما تقف بالماوس على الكلمة */
+.navbar-nav li a:hover {
+    color: #3b71ca;       /* الكلمة تنور أزرق */
+}
+/* تنسيق الناف بار بالكامل */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* ظل خفيف جداً */
+}
+
+/* اللوجو النصي */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1b60cf; /* اللون الأزرق الأساسي */
+}
+
+/* القائمة - ترجعها جنب بعض وتخفي النقط */
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #555; /* لون رمادي هادي */
+    font-size: 16px;
+}
+
+.nav-links li a:hover {
+    color: #3b71ca;
+}
+
+/* زرار الـ Login */
+.login-btn {
+    padding: 8px 20px;
+    background-color: #3b71ca;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* في ملف CSS */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none; /* يشيل الخط اللي تحت الكلام */
+}
+
+.logo-img {
+    height: 100px; /* تقدر تغير الطول عشان يناسب الناف بار بتاعك */
+    width: auto;   /* يحافظ على نسبة الأبعاد */
+    transition: transform 0.3s; /* تأثير حركي بسيط */
+}
+
+.logo-img:hover {
+    transform: scale(1.05); /* اللوجو يكبر شوية لما تقف عليه بالماوس */
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signup-style.css">
+    <title>إنشاء حساب جديد - TLR</title>
+    <link rel="stylesheet" href="login-style.css"> </head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">TLR</div>
+            <h2>انضم إلينا اليوم</h2>
+            <p>ابدأ رحلتك التعليمية في عالم التكنولوجيا الآن</p>
+            
+            <form action="#">
+                <div class="input-group">
+                    <label for="name">الاسم بالكامل</label>
+                    <input type="text" id="name" placeholder="أدخل اسمك" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" placeholder="example@mail.com" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" placeholder="****" required>
+                </div>
+
+                <button type="submit" class="login-btn" style="background-color: #00cba9;">إنشاء حساب</button>
+            </form>
+            
+            <p class="footer-text">لديك حساب بالفعل؟ <a href="login.html" style="color: #0056b3;">تسجيل الدخول</a></p>
+            <button class="back-home" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+        </div>
+    </div>
+
+</body>
+</html>
